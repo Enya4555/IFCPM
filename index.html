@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,31 +8,116 @@
     <meta name="author" content="Mariscal Aurore">
     <title>Le site de Dr Cody</title>
 </head>
+
 <body>
     <nav>
-        <a href=""></a>
-        <ul></ul> 
+        <a href="nav"> <img src="ressources/avatar.png" alt="Logo du site"> <h4>Dr cody</h4></a> <!--j'ai mit ressources/avatar.png afin d'avoir accés au chemin de l'image nécéssaire-->
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="#a propos">A propos</a></li>
+            <li><a href="#skills">Compétences</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#contact">Contact</a></li> <!--"#contact pour renvoyer à la section que j'ai identifier du meme nom !"-->
+        </ul>
     </nav>
     <header>
-        <div></div>
+        <div>
+            <h3>Salut moi c'est</h3> <!--h3 pour du petit texte-->
+            <h1>Dr Cody</h1> <!--h1 pour du titre texte-->
+            <h4>Je t'apprends a <strong> diagnostiquer les bugs</strong> et à <strong> soigner ton code.</strong></h4> <!--J'ai mit les balises strong afin de mettre en évidence certains mots-->
+            <li><a href="#projects">Découvrir mes projets</a></li>
+            <li><a href="#contact">Me contacter</a></li>
+            <a href="#"> <img src="ressources/avatar.png" alt="image du header"></a> <!--J'ai mit la meme ressources car j'ai pas l'autre image-->
+        </div>
         <figure></figure>
     </header>
     <main>
-        <section></section>
-        <section></section>
-        <section></section>
-        <section> </section>
+        <section id="a propos"> <!--les Id (identifiants) en question !!--> <!--J'ai mit la meme ressources car j'ai pas l'autre image-->
+            <ul>
+                <h2>A propos de moi</h2>
+                <img src="ressources/avatar.png" alt="image du a propos"> <!--J'ai mit la meme ressources car j'ai pas l'autre image-->
+                <h4>Je suis Dr Cody, explorateur du code et passionné par la transmission des connaissances ! Ma mission ? Transformer les concepts complexes en aventures accessibles, éveiller la curiosité et donner à chacun l'envie de creer. Entre deux bugs à soigner, j'imagine, j'expérimente et je partage mes découvertes. Parce qu'apprendre à coder, c'est surtout découvrir qu'on peut donner vie à ses idées !</h4>
+                <ul> <!--liste du a propos-->
+                    <li><h2>Expertise</h2> <h4>Web & design intéractif</h4></li>
+                    <li><h2>Univers</h2> <h4>Science-Fiction</h4></li>
+                    <li><h2>Archétypes</h2> <h4>The experimenter</h4></li> 
+                </ul>
+                <li><h4>Super-Pouvoir</h4> <h2>Débugger par télépathie</h2></li>
+            </ul>
+        </section>
+        <section id="skills">
+            <h2>Mes compétences</h2>
+            <ul>
+                <li><h4>HTML</h4> <progress value="95" max="100"></progress></li>
+                <li><h4>CSS</h4> <progress value="90" max="100"></progress></li>
+                <li><h4>JavaScript</h4> <progress value="70" max="100"></progress></li>
+                <li><h4>UI/UX Design</h4> <progress value="85" max="100"></progress></li> <!--balise progress afin de faire des barre de pourcentage-->
+            </ul>
+        </section>
+        <section id="projects">
+            <h2>Mes projets</h2>
+            <ul>
+                <li><h3>Game</h3> <p>Plateforme pedagogique dédiée auxétudiants du cours IFCPM.</p> <!-- titre et texte descriptif-->
+                   <li><h5>HTML</h5></li> <!-- J'ai mit en liste pour representer les cases du bas dans le mockup-->
+                   <li><h5>CSS</h5></li>
+                   <li><h5>JavaScript</h5></li>
+                </li>
+                <li><h3>Dashboard</h3> <p>Interface d'administration avec tableaux de bord et analytics.</p>
+                   <li><h5>HTML</h5></li>
+                   <li><h5>CSS</h5></li>
+                   <li><h5>JavaScript</h5></li>
+                   <li><h5>API</h5></li>
+                </li>
+                <li><h3>Avatar</h3> <p>Personnage genere via ChatGPT et adapté dans Adobe Illustrator.</p>
+                   <li><h5>ChatGPT</h5></li>
+                   <li><h5>Adobe Illustrator</h5></li>
+                </li>
+            </ul>
+        </section>
+        <section id="contact">
+            <h2>Prenez contact avec moi</h2>
+            <p>Une idée ? Un projet ?N'hesitez pas à me laisser un message, je serai ravi d'en discuter !</p>
+            <li>aurore.mariscal@hainaut-ea.be</li>
+            <li>071/53.14.22</li>
+            <a href="nav"> <img src="ressources/avatar.png" alt="image lettre"></a> <!--j'ai mit ressources/avatar.png afin d'avoir une image à mettre à la place de celle avec la lettre-->
+            <form action="" method="post"></form action> <!--Donc ici d'abord placer le form-->
+            <label for="name">Nom :</label>
+            <!--ensuite on introduit le label Nom pour ensuite faire l'input en type texte car c'est comme ca que s'inscrit un nom dans un formulaire-->
+            <input type="text" name="name" placeholder="Nom" autofocus>
+            <label for="mail">Mail :</label>
+            <!--ensuite on introduit le label mail avec un input de type email et un placeholder afin d'avoir le mot qui s'affiche tant que la personne ne l'a pas completé-->
+            <input type="email" name="mail" placeholder="Mail" autofocus>
+            <label for="objet">Objet :</label>
+            <!--pareil qu'avec la box nom car c'est du texte pas besoin de quelques chose de plus precis-->
+            <input type="text" name="objet" placeholder="Objet" autofocus>
+            <label for="message">Message :</label>
+            <textarea name="message" rows="10" placeholder="Message" autofocus></textarea>
+
+            <button type="submit">Envoyer</button>
+        </section>
     </main>
     <footer>
-        <a href=""></a>
-        <p></p>
-        <nav></nav>
-        <ul></ul>
-        <p></p>
+        <a href="nav"> <img src="ressources/avatar.png" alt="Logo du site"> <h4>Dr cody</h4></a> <!--Le meme que dans la nav-->
+        <p>Développeur front-end passionné par le web et les nouvelles technologies.</p>
+        <nav>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="#a propos">A propos</a></li>
+            <li><a href="#skills">Compétences</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#contact">Contact</a></li> <!--Comme dans la nav-->
+        </nav>
+        <ul>
+            <li><a href="#contact">Mail</a></li>
+            <li><a href="#contact">Téléphone</a></li>
+            <li><a href="#contact">Github</a></li>
+            <li><a href="#contact">Linkedin</a></li>
+        </ul>
+        <p>C 2026 Dr Cody Tous droits réservés.</p>
     </footer>
-   
+
 
 </body>
+
 </html>
 <!--Plusieurs balises, faire balise*le nombre de fois que tu veux-->
 <!--! + enter creer le doctype html-->
@@ -39,3 +125,6 @@
 <!--valeurs d'un atribut est aprés = la valeurs de name est viewport-->
 <!--le code doit etre indenter, Indenter avec les touches alt+shift+f-->
 <!--JE M'ENNUIE AAAAAAAAAAAAH-->
+<!--<a href="#"></a> il faut le relier à un ID portant le meme nom afin que si j'appuies sur le bouton il m'y emmene au lieu directement-->
+<!--<a href="tel:+32612345678">06 12 34 56 78</a> pour formater un lien telephone-->
+<!--barre de progression ou roue qui tournec'est <progress></progress>-->
